@@ -2,19 +2,19 @@
 
 Code and frozen analysis artifacts for the collaborative research project *Blind Denoiser Selection
 Without Noise Identification*. The analysis scripts recompute the included results from stored
-tensors on a CPU; the image demo also runs a classical denoiser. This repository accompanies a
-preprint in preparation. The JPEG/FBCNN experiment and ablation scripts are supplied
+tensors on a CPU; the image demo also runs a classical denoiser. This repository accompanies the
+preprint [arXiv:2611.40056](https://arxiv.org/abs/2611.40056). The JPEG/FBCNN experiment and ablation scripts are supplied
 under `experiments/jpeg_specialist/` and `tools/paper_appendices/`; their frozen outputs permit
 CPU analysis without redistributing the third-party model. See [RELEASE_NOTES.md](RELEASE_NOTES.md) for the exact scope and
 [PAPER_CODE_MAP.md](PAPER_CODE_MAP.md) to find the included analyses.
 
 The manuscript authors, in order, are Giovanni Nocerino, Matteo Colantoni,
-Rubén Sanchez-Garcia, and Luciano Dyballa. The source bundle was maintained in
+Rubén Sánchez-García, and Luciano Dyballa. The source bundle was maintained in
 Giovanni Nocerino's repository and is copied here with his permission. This release
 includes the manuscript analyses and a deployment demo. Individual contributions should not be
 inferred from the manuscript author order.
 
-Paper: public preprint link to be added when available.
+Paper: [*Blind Denoiser Selection Without Noise Identification*](https://arxiv.org/abs/2611.40056), arXiv:2611.40056.
 
 ## JPEG/FBCNN experiment
 
@@ -243,3 +243,15 @@ calibration; every primitive family is.
 See `requirements.txt`. The analysis is deterministic given the frozen tensors; the only version
 sensitivity observed is in the last few significant digits of p-values, from the BLAS behind
 numpy, and it affects no reported figure.
+
+## Citation
+
+```bibtex
+@misc{nocerino2026blind,
+  title         = {Blind Denoiser Selection Without Noise Identification},
+  author        = {Nocerino, Giovanni and Colantoni, Matteo and S{\'a}nchez-Garc{\'i}a, Rub{\'e}n and Dyballa, Luciano},
+  year          = {2026},
+  eprint        = {2611.40056},
+  archivePrefix = {arXiv}
+}
+```

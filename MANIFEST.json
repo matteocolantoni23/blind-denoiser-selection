@@ -11,9 +11,9 @@
    "sha256": "f7f3b47f3806e2f52ffba47cd4bb969b50b0c643adb9c3918e0638e451dd4f0c"
   },
   "demo/route.py": {
-   "bytes": 11696,
-   "mtime": "2026-11-11 17:54:20",
-   "sha256": "b818b29ffedd71a34c58ae90e3514b36b71c85557f23f63bb82d6da6c05f232b"
+   "bytes": 11704,
+   "mtime": "2026-12-07 13:19:32",
+   "sha256": "10ba8844e0ec10deb53e849b95c05814cab0ce6b7ef7884d30ebe1851c834dce"
   },
   "deploy/routing_table.npz": {
    "bytes": 431952,
@@ -109,6 +109,11 @@
    "bytes": 756,
    "mtime": "2026-11-27 21:17:12",
    "sha256": "651a1fc17f8f8ba39ebfe4f95e8b1f93739f64236db905ff189c2f896fa974f3"
+  },
+  "experiments/jpeg_specialist/fig_example_jpeg.py": {
+   "bytes": 5286,
+   "mtime": "2026-12-07 13:19:32",
+   "sha256": "66621d1676e60341d0b40bb9a1c36ac5d6b6a2be2b7c6796acbb990923181bf8"
   },
   "experiments/jpeg_specialist/results/controls_strong.csv": {
    "bytes": 4440,
@@ -744,6 +749,11 @@
    "bytes": 25859,
    "mtime": "2026-11-11 17:54:20",
    "sha256": "047eb1f5dee235e58b2e32b12a06889b838aff8f221315a9a2d2f87e4e6e0018"
+  },
+  "experiments/routing_example/outputs.npz": {
+   "bytes": 3912862,
+   "mtime": "2026-12-07 13:19:33",
+   "sha256": "c37b0f70517024f173d8b6acbe18997e444fe7546da4390f90091607cc05a8b1"
   },
   "experiments/sensitivity/bench_descriptor.py": {
    "bytes": 12946,
@@ -5371,9 +5381,14 @@
    "sha256": "138d31ed81853a295bf7defabaea16a28f8fc78180316a703426f559a2717e3c"
   },
   "tools/build_fig_0127.py": {
-   "bytes": 9428,
-   "mtime": "2026-11-11 17:54:20",
-   "sha256": "fe8e97f63be569c7f7e55368cbde2aa76fbd0356e1dead03073837db6c99da73"
+   "bytes": 9496,
+   "mtime": "2026-12-07 13:19:42",
+   "sha256": "dc674a5634728f134217f257e372fb908996ef8989cafa7f2135290ea8668d86"
+  },
+  "tools/build_fig_02_pca.py": {
+   "bytes": 6793,
+   "mtime": "2026-12-07 13:19:43",
+   "sha256": "7f1807369ba37bd4f984aba3c5245f24dbdcd2ec6d8871d002661f766c86bd82"
   },
   "tools/build_fig_03.py": {
    "bytes": 3328,
@@ -5381,19 +5396,24 @@
    "sha256": "b302733b91a7bdaaf94d2db3ca6e1c1c9e65bf18ac5f53ae4553b9bbc0df59bb"
   },
   "tools/build_fig_04.py": {
-   "bytes": 2516,
-   "mtime": "2026-11-11 17:54:20",
-   "sha256": "e5fde945055b4a978f8266fa579d0ac7bccb1f8bd044001810065d86478c3b31"
+   "bytes": 2532,
+   "mtime": "2026-12-07 13:19:43",
+   "sha256": "e5fa2395c05bcf2bf9a4308326773d028e5a359957d384dace4a864708b8966b"
   },
   "tools/build_fig_05.py": {
-   "bytes": 4639,
-   "mtime": "2026-11-11 17:54:20",
-   "sha256": "a7be6eccf7ef13937d93a04648af3d2c45aacd907969696fb5487dba14f458a3"
+   "bytes": 4629,
+   "mtime": "2026-12-07 13:19:43",
+   "sha256": "3543416bdfef61d44b5b7bad8ddd8cf0e98ba71f59ae9973ec1d902974b5f3f3"
   },
   "tools/build_fig_08.py": {
    "bytes": 4219,
    "mtime": "2026-11-11 17:54:20",
    "sha256": "8ed09f4513dedb71b90dfba4ad24db063d0fdaae02b336d9fdd02868bd4c3dec"
+  },
+  "tools/build_fig_routing_example.py": {
+   "bytes": 11197,
+   "mtime": "2026-12-07 13:19:43",
+   "sha256": "e0d321962ecf734a8e8e642c005073f9a4aef806cc31c1f87281c0965dee8f27"
   },
   "tools/build_pipeline_figure.py": {
    "bytes": 6590,
@@ -5474,6 +5494,11 @@
    "bytes": 9607,
    "mtime": "2026-11-27 13:54:43",
    "sha256": "a8c3a94d7c65f7631f4ca80684fa45ae128d78f934245be458058744ccc77544"
+  },
+  "tools/merged_pool_baselines.py": {
+   "bytes": 11709,
+   "mtime": "2026-12-07 13:19:44",
+   "sha256": "df745ed31e05272488f6b18d54a96b6ddee4f64ee7514b732eadad7ffcc3dabf"
   },
   "tools/merged_pool_new_conditions.py": {
    "bytes": 7092,
@@ -5586,7 +5611,7 @@
    "sha256": "9226e00ec0088dee879a1bdcb8823c891d0fd6d1d52738c22f7efa3fa7540fb0"
   }
  },
- "n_files": 1117,
- "total_bytes": 81672112,
- "written": "2026-11-27 21:47:22"
+ "n_files": 1122,
+ "total_bytes": 85620041,
+ "written": "2026-12-07 13:20:37"
 }

@@ -2,7 +2,10 @@
 
 This repository is a separate copy of the collaborative source bundle maintained by Giovanni
 Nocerino, shared with his permission. It starts from the tracked tree at source commit `1cbfb06`
-(11 November 2026), with a fresh Git history. The original private repository and its history have not been changed.
+(11 November 2026), with a fresh Git history. It also includes the paper figures and analyses
+added to the source repository up to 2 December 2026 (source commit `29a4a93`): the routing
+examples over the 36 candidates, the merged-pool baselines, the PCA version of Figure 2 and the
+relabelled figures. The original repository and its history have not been changed.
 
 ## What is included
 
@@ -25,7 +28,7 @@ without a checkpoint. The other JPEG analyses use a different quality set and mu
 substituted for this experiment. The PCA script for the new-corruption panel is under
 `tools/paper_appendices/`. The FBCNN implementation and checkpoint must be obtained from the
 official third-party release, as documented in the README. The manuscript PDF is not included;
-a public preprint link will be added on release.
+the preprint is [arXiv:2611.40056](https://arxiv.org/abs/2611.40056).
 
 `notebooks/09_new_conditions_checks.ipynb` incorporates the 13 November analysis of
 SIDD validation blocks and the available new corruption conditions. Unlike the figure notebooks,
@@ -37,8 +40,8 @@ The source bundle’s demo photograph had no recorded provenance, so this copy u
 generated synthetic demo panel.
 
 The build instructions in the README apply to results for which frozen inputs are present. No
-photograph datasets or third-party model weights are included. Please consult the public preprint
-once released for the final result set and citation.
+photograph datasets or third-party model weights are included. Please consult the preprint,
+[arXiv:2611.40056](https://arxiv.org/abs/2611.40056), for the final result set and citation.
 
 The manuscript's descriptor ablation includes the four-pool analysis and also
 combines the lag-one correlation and radial-band groups and reports an all-36-candidate column.
