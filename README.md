@@ -65,6 +65,10 @@ the manuscript, routing recovers 43–66% of the available oracle improvement in
 with a gap above 2 dB. These results are group findings; the code history does not identify each
 person's contribution to every experiment.
 
+![Routing example from the preprint](figures/fig_routing_example_36.png)
+
+*Two test photographs, one corrupted by 8% impulse noise and one by Gaussian plus impulse noise. From left: the clean image, the noisy input, the best fixed denoiser on average over the 36 candidates (SCUNet), and the denoiser that D13 routing selects (an impulse specialist), with PSNR. Routing gains 16.24 dB and 7.81 dB over the fixed choice. `tools/build_fig_routing_example.py` redraws it from the stored outputs and ImageNette.*
+
 ## Try the demo
 
 ```bash
@@ -124,9 +128,7 @@ applies the denoiser that condition prefers. The classical pool runs out of the 
 network pools the script reports the denoiser it would use and stops, since their checkpoints are
 not shipped — the selection itself needs none of them.
 
-![synthetic routing example](demo/example_panel.png)
-
-This generated example shows routing under banding noise. The worked checks in `demo/README.md`
+The worked checks in `demo/README.md`
 include cases where the selected denoiser loses to a fixed candidate; the route is not guaranteed
 to be optimal for each image.
 
